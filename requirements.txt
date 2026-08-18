@@ -1,0 +1,33 @@
+# RAG pipeline dependencies
+# All LangChain packages must be upgraded together to stay compatible.
+# To upgrade: pip install --upgrade langchain langchain-community langchain-core langchain-text-splitters langchain-chroma langchain-huggingface langchain-groq
+
+# Environment
+python-dotenv>=1.0.0
+
+# Stage 1: PDF Ingestion
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+pypdf>=4.0.0
+
+# Stage 4: Embeddings + Vector Store
+langchain-huggingface>=0.1.0
+langchain-chroma>=0.2.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Stage 5: LLM + RAG Chain
+langchain-groq>=0.2.0
+groq>=0.9.0
+
+# Stage 6: API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0       # for FastAPI TestClient
+pydantic-settings>=2.0.0
+
+# Evaluation
+ragas>=0.1.0
+datasets>=2.0.0

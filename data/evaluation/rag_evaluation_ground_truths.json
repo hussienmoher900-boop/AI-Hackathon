@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "What is fibromyalgia, and what are its most common symptoms?",
+    "ground_truth": ""
+  },
+  {
+    "id": 2,
+    "question": "What are the three main underlying processes investigated in the pathophysiology of fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 3,
+    "question": "What is central sensitization, and how does it contribute to pain in fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between central sensitization and peripheral sensitization?",
+    "ground_truth": ""
+  },
+  {
+    "id": 5,
+    "question": "What are hyperalgesia and allodynia, and how are they related to fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 6,
+    "question": "Which neurotransmitters are increased and which are decreased in fibromyalgia according to the review?",
+    "ground_truth": ""
+  },
+  {
+    "id": 7,
+    "question": "What role does substance P play in the central sensitization process?",
+    "ground_truth": ""
+  },
+  {
+    "id": 8,
+    "question": "How do A-delta fibers and C fibers differ in transmitting pain signals?",
+    "ground_truth": ""
+  },
+  {
+    "id": 9,
+    "question": "What role do inflammatory and immune mechanisms play in fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 10,
+    "question": "How can psychological factors such as stress, anxiety, and depression affect fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 11,
+    "question": "What is the relationship between sleep disturbances and fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 12,
+    "question": "How have the diagnostic criteria for fibromyalgia changed from the 1990 ACR criteria to the 2010\u20132011 criteria?",
+    "ground_truth": ""
+  },
+  {
+    "id": 13,
+    "question": "What are the Widespread Pain Index (WPI) and Symptom Severity Scale (SSS)?",
+    "ground_truth": ""
+  },
+  {
+    "id": 14,
+    "question": "Why is diagnosing fibromyalgia difficult, and what is the current status of diagnostic biomarkers?",
+    "ground_truth": ""
+  },
+  {
+    "id": 15,
+    "question": "Which genetic biomarkers or genes have been investigated as potential factors associated with fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 16,
+    "question": "What pharmacological treatments are discussed in the review, and what symptoms do they target?",
+    "ground_truth": ""
+  },
+  {
+    "id": 17,
+    "question": "Why is treatment for fibromyalgia considered multidisciplinary rather than based on a single treatment?",
+    "ground_truth": ""
+  },
+  {
+    "id": 18,
+    "question": "How can physical exercise improve symptoms and quality of life in patients with fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 19,
+    "question": "What are the differences between exercise therapy, hydrotherapy, electrotherapy, and manual therapy in the treatment of fibromyalgia?",
+    "ground_truth": ""
+  },
+  {
+    "id": 20,
+    "question": "Based on the review, why is an individualized treatment plan important for patients with fibromyalgia?",
+    "ground_truth": ""
+  }
+]

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment variables — NEVER commit this
+.env
+
+# Vector store index (large, rebuilds from PDF)
+chroma_db/
+
+# HuggingFace model cache
+.cache/
+
+# Editor
+.vscode/
+.idea/

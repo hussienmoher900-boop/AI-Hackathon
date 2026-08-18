@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "question": "What is fibromyalgia, and what are its most common symptoms?",
+    "expected_keywords": [
+      "widespread musculoskeletal pain",
+      "fatigue",
+      "sleep disturbances",
+      "cognitive impairment",
+      "tender points"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What are the three main underlying processes investigated in the pathophysiology of fibromyalgia?",
+    "expected_keywords": [
+      "central sensitization",
+      "hypothalamic-pituitary-adrenal axis dysfunction",
+      "neurotransmitter abnormalities"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is central sensitization, and how does it contribute to pain in fibromyalgia?",
+    "expected_keywords": [
+      "central sensitization",
+      "dorsal horn hyperexcitability",
+      "reduced descending inhibition",
+      "amplified pain signaling",
+      "widespread pain"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between central sensitization and peripheral sensitization?",
+    "expected_keywords": [
+      "central sensitization",
+      "peripheral sensitization",
+      "spinal dorsal horn",
+      "nociceptor hyperexcitability"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What are hyperalgesia and allodynia, and how are they related to fibromyalgia?",
+    "expected_keywords": [
+      "hyperalgesia",
+      "allodynia",
+      "central sensitization",
+      "fibromyalgia",
+      "abnormal pain processing"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Which neurotransmitters are increased and which are decreased in fibromyalgia according to the review?",
+    "expected_keywords": [
+      "substance p increased",
+      "glutamate increased",
+      "serotonin decreased",
+      "noradrenaline decreased",
+      "dopamine decreased"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What role does substance P play in the central sensitization process?",
+    "expected_keywords": [
+      "substance p",
+      "central sensitization",
+      "dorsal horn",
+      "nmda receptor activation",
+      "neuroinflammation"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How do A-delta fibers and C fibers differ in transmitting pain signals?",
+    "expected_keywords": [
+      "thinly myelinated",
+      "unmyelinated",
+      "fast conduction",
+      "slow conduction",
+      "sharp localized pain"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What role do inflammatory and immune mechanisms play in fibromyalgia?",
+    "expected_keywords": [
+      "pro-inflammatory cytokines",
+      "microglial activation",
+      "immune dysregulation",
+      "low-grade inflammation",
+      "neuroinflammation"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How can psychological factors such as stress, anxiety, and depression affect fibromyalgia?",
+    "expected_keywords": [
+      "central sensitization",
+      "hypothalamic-pituitary-adrenal axis",
+      "cortisol dysregulation",
+      "pain amplification",
+      "catastrophizing"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What is the relationship between sleep disturbances and fibromyalgia?",
+    "expected_keywords": [
+      "non-restorative sleep",
+      "alpha-delta sleep anomaly",
+      "pain amplification",
+      "central sensitization"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "How have the diagnostic criteria for fibromyalgia changed from the 1990 ACR criteria to the 2010\u20132011 criteria?",
+    "expected_keywords": [
+      "widespread pain index",
+      "symptom severity scale",
+      "tender point count",
+      "1990 acr criteria",
+      "2010 acr criteria"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What are the Widespread Pain Index (WPI) and Symptom Severity Scale (SSS)?",
+    "expected_keywords": [
+      "widespread pain index",
+      "symptom severity scale",
+      "19 body regions",
+      "fatigue unrefreshed sleep",
+      "fibromyalgia diagnostic criteria"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Why is diagnosing fibromyalgia difficult, and what is the current status of diagnostic biomarkers?",
+    "expected_keywords": [
+      "lack of objective tests",
+      "central sensitization",
+      "no validated biomarkers",
+      "symptom overlap",
+      "research biomarkers"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Which genetic biomarkers or genes have been investigated as potential factors associated with fibromyalgia?",
+    "expected_keywords": [
+      "comt",
+      "slc6a4",
+      "bdnf",
+      "htr2a",
+      "drd4"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "What pharmacological treatments are discussed in the review, and what symptoms do they target?",
+    "expected_keywords": [
+      "duloxetine",
+      "pregabalin",
+      "milnacipran",
+      "pain",
+      "fatigue"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Why is treatment for fibromyalgia considered multidisciplinary rather than based on a single treatment?",
+    "expected_keywords": [
+      "multimodal approach",
+      "exercise therapy",
+      "cognitive behavioral therapy",
+      "pharmacologic treatment",
+      "interdisciplinary team"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "How can physical exercise improve symptoms and quality of life in patients with fibromyalgia?",
+    "expected_keywords": [
+      "aerobic exercise",
+      "strength training",
+      "graded exercise program",
+      "pain reduction",
+      "improved sleep quality"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "What are the differences between exercise therapy, hydrotherapy, electrotherapy, and manual therapy in the treatment of fibromyalgia?",
+    "expected_keywords": [
+      "exercise therapy",
+      "hydrotherapy",
+      "electrotherapy",
+      "manual therapy",
+      "fibromyalgia"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Based on the review, why is an individualized treatment plan important for patients with fibromyalgia?",
+    "expected_keywords": [
+      "heterogeneous symptom presentation",
+      "comorbid conditions",
+      "treatment response variability",
+      "patient-centered goals"
+    ]
+  }
+]
